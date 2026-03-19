@@ -1,0 +1,38 @@
+I used Github CoPilot: Gpt-5.3-Codex to help develop this project.
+
+I started off by planning out the project by setting up all the funtions needed to create the project and then worked on implementing each function. Once each 
+function was implemented, I would test out the different options on the TradeJournal menu and try out different edge cases to ensure the program worked correctly
+and fix mistakes as they appeared.
+
+Prompts:
+
+ 1.) 
+ i'll do the Trade Journal create a plan for me that i need to do complete the project, the plan should contain a description of the project, the functions needed, 
+ and any libraries needed
+
+2.)
+for the exit price what happens if the user hasnt exited the position yet>
+
+3.)
+Review my implementation for init_db
+
+4.)
+How do I pass my cursor from init_db to other functions
+
+5.) 
+Review my implementation of add_trade
+
+6.) 
+Add type annotationst to the cursor and connection parameters
+
+7.)
+One by one execute the following functions after add_trade
+
+8.)
+The exit trade question should have a way for users to say they have not yet exited trade and then their should be a status column that says whether the trade is 
+open or close
+
+9.) 
+When a user wants to calculate their PnL, take the sum of the entire PnL column and return that value as the total
+
+ 
